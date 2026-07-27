@@ -1,0 +1,6 @@
+.env
+msbaenv/
+__pycache__/
+*.pyc
+vectorstore/
+.DS_Store
