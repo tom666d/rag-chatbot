@@ -77,12 +77,17 @@ streamlit run ragapp.py
 
 The app will open automatically at `http://localhost:8501`. Upload a PDF or TXT file and start asking questions.
 
-## Example
-
-Uploading the ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) paper and asking:
-
-- **"What is the Transformer architecture?"** → returns an accurate summary grounded in the paper's actual architecture description.
-- **"What is the capital of France?"** → the model correctly declines to answer, since this isn't covered by the uploaded document.
+## Demo
+ 
+Uploading the ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) paper and asking questions about it:
+ 
+**Grounded answer** — the model correctly summarizes the Transformer architecture straight from the paper's content:
+ 
+![RAG Chatbot answering a question about the Transformer architecture](screenshots/demo-qa.png)
+ 
+**Refuses out-of-scope questions** — when asked something unrelated to the uploaded document, the model honestly says it doesn't know instead of hallucinating an answer:
+ 
+![RAG Chatbot declining to answer a question outside the document's scope](screenshots/demo-reject.png)
 
 ## Project Structure
 
